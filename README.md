@@ -148,25 +148,6 @@ python evaluation/evaluate_pet_clinical_probe.py \
 python evaluation/bootstrap_all_baselines.py
 ```
 
-## Data
-
-This project uses FDG-PET scans and matched SUVR profiles from the ADNI dataset. Due to data use agreements, the raw imaging data cannot be shared publicly. Researchers can apply for access at [ADNI](https://adni.loni.usc.edu/).
-
-Each subject requires:
-- A 3D FDG-PET NIfTI volume
-- A 120-region SUVR CSV file (derived from the AAL atlas)
-
-## Citation
-
-```bibtex
-@inproceedings{zhang2025remappet,
-  title={ReMAP-PET: Region-guided Metabolic Alignment with Partial-tuned PET Encoders},
-  author={Zhang, Dai},
-  booktitle={Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
-  year={2025}
-}
-```
-
 ## License
 
 This project is released for academic research purposes.
