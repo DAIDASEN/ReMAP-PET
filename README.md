@@ -1,9 +1,5 @@
 # ReMAP-PET
 
-**ReMAP-PET: Region-guided Metabolic Alignment with Partial-tuned PET Encoders**
-
-This is the official code repository for our EMNLP 2025 submission.
-
 <p align="center">
   <img src="figures/Method.png" width="95%"/>
 </p>
